@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aviator Lite</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Aviator Lite</h1>
+      <p class="subtitle">Cash out before it crashes.</p>
+
+      <section class="multiplier-card">
+        <div id="status" class="status">Waiting for next round…</div>
+        <div id="multiplier" class="multiplier">1.00x</div>
+      </section>
+
+      <section class="controls">
+        <label>
+          Bet Amount
+          <input id="betInput" type="number" min="1" value="10" />
+        </label>
+        <div class="buttons">
+          <button id="betBtn">Place Bet</button>
+          <button id="cashoutBtn" disabled>Cash Out</button>
+        </div>
+      </section>
+
+      <section class="wallet-card">
+        <div>Balance: <strong id="balance">1000.00</strong></div>
+        <div>Current Bet: <strong id="currentBet">0.00</strong></div>
+        <div>Last Win: <strong id="lastWin">0.00</strong></div>
+      </section>
+
+      <section>
+        <h2>Round history</h2>
+        <ul id="history" class="history"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
